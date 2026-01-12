@@ -1,0 +1,2262 @@
+[
+    {
+        "code": "PROD-25429",
+        "name": "JEANS SKINNY",
+        "price": 100000.0,
+        "description": "SKINNI CON ROTULADOS EN VOLCILLOS TRACEROS TALLA 14 MARCA GARAY",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-000226",
+        "name": "031005",
+        "price": 20000.0,
+        "description": "bodys fennyx",
+        "category": "Ropa",
+        "stock": 10,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "2222",
+        "name": "ABRIGO PAÑO",
+        "price": 95000.0,
+        "description": "T/M",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-25436",
+        "name": "BAGGY TORERO",
+        "price": 110000.0,
+        "description": "TORERO MARCA GARAY TALLA 14",
+        "category": "Ropa",
+        "stock": 2,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03934",
+        "name": "BLAZER CORTO",
+        "price": 60000.0,
+        "description": "ROJO XL NEGRO XL NEGRO L",
+        "category": "Ropa",
+        "stock": 3,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03990",
+        "name": "BLUE JEAN CABALLERO",
+        "price": 100000.0,
+        "description": "TALLA 30 COLOR NEGRO/AZUL OSCURO/AZUL CLARO",
+        "category": "Ropa",
+        "stock": 3,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03981",
+        "name": "BLUE JEAN CABALLERO",
+        "price": 100000.0,
+        "description": "TALLA 32 COLOR NEGRO/ AZUL CLARO/ AZUL OSCURO",
+        "category": "Ropa",
+        "stock": 3,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03994",
+        "name": "BLUE JEAN CABALLERO",
+        "price": 100000.0,
+        "description": "TALLA 34 COLOR NEGRO/AZUL CLARO/AZUL OSCURO",
+        "category": "Ropa",
+        "stock": 3,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03995",
+        "name": "BLUE JEAN CABALLERO",
+        "price": 100000.0,
+        "description": "TALLA 36 2 AZUL CLARO/ 1 AZUL OSCURO",
+        "category": "Ropa",
+        "stock": 3,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03902",
+        "name": "BLUSA",
+        "price": 30000.0,
+        "description": "COLOR NEGRO CON MANGAS 3/4 CUELLO DE BANDEJA T/S",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03907",
+        "name": "BLUSA",
+        "price": 30000.0,
+        "description": "BLANCA MANGA CORTA T/XS",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-1781",
+        "name": "BLUSA DAMA",
+        "price": 90000.0,
+        "description": "BEIGE LAZOS DELANTEROS TALLA L",
+        "category": "Ropa",
+        "stock": 0,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-1825",
+        "name": "BLUSA DAMA",
+        "price": 50000.0,
+        "description": "SIN MANGAS NEGRA Y BLANCA TALLA S",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03939",
+        "name": "BLUSA DAMA",
+        "price": 50000.0,
+        "description": "MANGA LARGA SEDA TALLA S BLANCA",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03953",
+        "name": "BLUSA DAMA",
+        "price": 30000.0,
+        "description": "AZUL MANGA LARGA TALLA S",
+        "category": "Ropa",
+        "stock": 0,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03955",
+        "name": "BLUSA DAMA",
+        "price": 30000.0,
+        "description": "BORDADA AZUL CIELO TALLA S",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03958",
+        "name": "BLUSA DAMA",
+        "price": 35000.0,
+        "description": "SIN MANGAS NARANJA BLANCO TALLA M",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03979",
+        "name": "BLUSA DAMA",
+        "price": 40000.0,
+        "description": "CON CUELLO AZUL TALLA L",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-000024",
+        "name": "BLUSA ESTAMPADA",
+        "price": 40000.0,
+        "description": "T/M",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-000025",
+        "name": "BLUSA LISA",
+        "price": 35000.0,
+        "description": "T/L",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03924",
+        "name": "BODY",
+        "price": 25000.0,
+        "description": "SIN MANGA COLOR MARRÓN T/U",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03921",
+        "name": "BODY",
+        "price": 30000.0,
+        "description": "MANGA LARGA ANIMAL PRINT CUELLO CUADRADO TALLA ÚNICA",
+        "category": "Ropa",
+        "stock": 0,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-003912",
+        "name": "BODY",
+        "price": 30000.0,
+        "description": "MANGA LARGA ANIMAL PRINT CUELLO TORTUGA TALLA ÚNICA",
+        "category": "Ropa",
+        "stock": 0,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03919",
+        "name": "BODY",
+        "price": 25000.0,
+        "description": "MANGA CORTA DE TIRANTES COLOR ROJO TALLA UNICA",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03917",
+        "name": "BODY",
+        "price": 25000.0,
+        "description": "SIN MANGAS COLOR ROSA VIEJO TALLA U",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03914",
+        "name": "BODY",
+        "price": 30000.0,
+        "description": "MANGA LARGA COLOR NEGRO DE PUNTOS BLANCOS  TALLA U",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03916",
+        "name": "BODY",
+        "price": 30000.0,
+        "description": "MANGA LARGA CUELLO TORTUGA COLOR ROJO CON PUNTOS BLANCOS. T/U",
+        "category": "Ropa",
+        "stock": 0,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-8050",
+        "name": "BODY DAMA",
+        "price": 110000.0,
+        "description": "TIRAS VERDE CON BEIGE TALLA L",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-0211",
+        "name": "BODY DAMA",
+        "price": 40000.0,
+        "description": "AZUL SIN MANGAS TALLA UNICA",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03944",
+        "name": "BODY DAMA",
+        "price": 30000.0,
+        "description": "SPORT TALLA S NEGRO  Y ROJO",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03925",
+        "name": "BOLSO",
+        "price": 30000.0,
+        "description": "HELLO KITTY TOTE BAG",
+        "category": "Accesorios",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03926",
+        "name": "BOLSO",
+        "price": 30000.0,
+        "description": "TOTE BAG HELLO KITTY",
+        "category": "Accesorios",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-000039",
+        "name": "BOLSO GRANDE",
+        "price": 85000.0,
+        "description": "CUERO",
+        "category": "Accesorios",
+        "stock": 4,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-000040",
+        "name": "BOLSO PEQUEÑO",
+        "price": 45000.0,
+        "description": "TELA",
+        "category": "Accesorios",
+        "stock": 2,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-00048",
+        "name": "BOLSOS VICTORIA",
+        "price": 100000.0,
+        "description": "TOTE BAG VICTORIA SECRETS",
+        "category": "Accesorios",
+        "stock": 2,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-02906",
+        "name": "BUZO",
+        "price": 40000.0,
+        "description": "MANGA LARGA UNISEX COLOR NEGRO T/S",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-000178",
+        "name": "BUZO NIÑA",
+        "price": 30000.0,
+        "description": "MANGA LARGA LILA TALLA 12 AÑOS",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03956",
+        "name": "BUZO UNISEX",
+        "price": 30000.0,
+        "description": "CON CAPUCHA/ MANGA CORTA BEIGE/ NEGRO",
+        "category": "Ropa",
+        "stock": 0,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "00281",
+        "name": "CAMISA",
+        "price": 30000.0,
+        "description": "CAMISA AZUL CON LETRAS T/M",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "02802",
+        "name": "CAMISA",
+        "price": 30000.0,
+        "description": "BLANCA CARA COREANA T/S",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "01792",
+        "name": "CAMISA",
+        "price": 30000.0,
+        "description": "COLOR PERLA CON TIGER T/U",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "0280",
+        "name": "CAMISA",
+        "price": 30000.0,
+        "description": "COLOR NEGRO CON O.V.N.I T/S",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "01791",
+        "name": "CAMISA",
+        "price": 30000.0,
+        "description": "COLOR GRIS CON AGUACTE T/U",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "0179",
+        "name": "CAMISA",
+        "price": 30000.0,
+        "description": "COLOR GRIS CON MICKEY MOUSE T/U",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "5109",
+        "name": "CAMISA",
+        "price": 25000.0,
+        "description": "AZUL MARINO T/L",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "000048",
+        "name": "CAMISA CABALLERO",
+        "price": 80000.0,
+        "description": "MANGA LARGA COLOR MOSTAZA T/L",
+        "category": "Ropa",
+        "stock": 0,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-1604",
+        "name": "CAMISA CABALLERO",
+        "price": 88000.0,
+        "description": "MANGA CORTA XL VERDE CON CUADROS NEGROS",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-7310",
+        "name": "CAMISA CABALLERO",
+        "price": 108000.0,
+        "description": "TALLA M MANGA CORTA ESTAMPADA VERDE",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-000047",
+        "name": "CAMISA CABALLERO",
+        "price": 50000.0,
+        "description": "TALLA M COLOR AZUL",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-3496",
+        "name": "CAMISA CABALLERO",
+        "price": 95000.0,
+        "description": "TALLA M CUADROS VINO Y BLANCO TALLA L CUADROS MARRONES AZUL",
+        "category": "Ropa",
+        "stock": 2,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-01726",
+        "name": "CAMISA CABALLERO",
+        "price": 75000.0,
+        "description": "TELA LINO MANGA LARGA /CUELLO MAO TALLA L/ AMARILLA TALLA S/ BEIGE",
+        "category": "Ropa",
+        "stock": 2,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-049",
+        "name": "CAMISA CABALLERO",
+        "price": 105000.0,
+        "description": "BLANCA MANGA LARGA TALLA  L",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03957",
+        "name": "CAMISA CABALLERO",
+        "price": 30000.0,
+        "description": "MANGA CORTA NEGRA TALLA S",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03965",
+        "name": "CAMISA CABALLERO",
+        "price": 45000.0,
+        "description": "MANGA CORTA TALLA XL PALMERAS BLANCO/NEGRO",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03974",
+        "name": "CAMISA CABALLERO",
+        "price": 50000.0,
+        "description": "MANGA LARGA CUELLO MAO TALLA M",
+        "category": "Ropa",
+        "stock": 0,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03975",
+        "name": "CAMISA CABALLERO",
+        "price": 80000.0,
+        "description": "MANGA LARGA AZUL CON PUNTOS BORDADOS TALLA M",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03980",
+        "name": "CAMISA CABALLERO",
+        "price": 35000.0,
+        "description": "TALLA S VERDE HIPPIE",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-1358",
+        "name": "CAMISA DAMA",
+        "price": 60000.0,
+        "description": "MANGA LARGA CORTA BEIGE TALLA M",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-1392",
+        "name": "CAMISA DAMA",
+        "price": 60000.0,
+        "description": "MANGA LARGA TALLA M BEIGE TIPO CORSET",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-1031",
+        "name": "CAMISA DAMA",
+        "price": 60000.0,
+        "description": "MANGA LARGA BEIGE TALLA S",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-000008",
+        "name": "CAMISA ESTAMPADA",
+        "price": 45000.0,
+        "description": "T/U MANGA LARGA",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03977",
+        "name": "CAMISA NIÑO",
+        "price": 35000.0,
+        "description": "TALLA 14 AÑOS BEIGE CON CUELLO/MANGA CORTA",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-000019",
+        "name": "CAMISA SEDA",
+        "price": 55000.0,
+        "description": "T/XL",
+        "category": "Ropa",
+        "stock": 2,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-000033",
+        "name": "CAMISETA ALGODON",
+        "price": 15000.0,
+        "description": "T/S",
+        "category": "Ropa",
+        "stock": 5,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-000034",
+        "name": "CAMISETA BASICA",
+        "price": 15000.0,
+        "description": "T/M",
+        "category": "Ropa",
+        "stock": 3,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-000035",
+        "name": "CAMISETA DIBUJO",
+        "price": 20000.0,
+        "description": "T/L",
+        "category": "Ropa",
+        "stock": 6,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03935",
+        "name": "CARDIGAN DAMA",
+        "price": 30000.0,
+        "description": "BLANCO TALLA S",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03945",
+        "name": "CARDIGAN DAMA",
+        "price": 35000.0,
+        "description": "CORTO BEIGE TALLA M",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03960",
+        "name": "CARDIGAN DAMA",
+        "price": 50000.0,
+        "description": "SIN MANGAS BEIGE TALLA XL",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03971",
+        "name": "CHALECO DAMA",
+        "price": 50000.0,
+        "description": "SIN MANGAS",
+        "category": "Ropa",
+        "stock": 7,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03972",
+        "name": "CHALECO DAMA",
+        "price": 70000.0,
+        "description": "LARGO/SIN MANGAS NEGRO TALLA L",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03961",
+        "name": "CHALECO DAMA",
+        "price": 70000.0,
+        "description": "LARGO/SIN MANGAS TALLA M COLOR BEIGE",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-000030",
+        "name": "CHAQUETA FINA",
+        "price": 35000.0,
+        "description": "T/S",
+        "category": "Ropa",
+        "stock": 4,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-000029",
+        "name": "CHAQUETA PUNTO",
+        "price": 45000.0,
+        "description": "T/M",
+        "category": "Ropa",
+        "stock": 4,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-5257",
+        "name": "CHEMISE CABALLERO",
+        "price": 80000.0,
+        "description": "TALLA L/ A RAYAS AMARILLAS TALLA L/ BALCO RAYAS BEIGE",
+        "category": "Ropa",
+        "stock": 2,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-5288",
+        "name": "CHEMISE CABALLERO",
+        "price": 65000.0,
+        "description": "BLANCA CON CIERRE TALLA XL",
+        "category": "Ropa",
+        "stock": 0,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-7682",
+        "name": "CHEMISE CABALLERO",
+        "price": 65000.0,
+        "description": "ROJA TALLA XL",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-5287",
+        "name": "CHEMISE CABALLERO",
+        "price": 65000.0,
+        "description": "ROJA TALLA XL",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03942",
+        "name": "CHEMISE CABALLERO",
+        "price": 40000.0,
+        "description": "MARCA CHAMPS",
+        "category": "Ropa",
+        "stock": 5,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03943",
+        "name": "CHEMISE CABALLERO",
+        "price": 40000.0,
+        "description": "ESTAMPADAS",
+        "category": "Ropa",
+        "stock": 3,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03962",
+        "name": "CHEMISE CABALLERO",
+        "price": 40000.0,
+        "description": "TALLA L BALNCO/NEGRO",
+        "category": "Ropa",
+        "stock": 0,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03978",
+        "name": "CHEMISE CABALLERO",
+        "price": 50000.0,
+        "description": "RALPH LAUREN TALLA L",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-6928",
+        "name": "CHEMISE DAMA",
+        "price": 40000.0,
+        "description": "ROSADA TALLA M",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-25440",
+        "name": "CHORT DE BRILLOS CLARO",
+        "price": 90.0,
+        "description": "CHORT DE BRILLOS Y FLEQUILLO MARCA GARAY TALLA 10 TALLA 12 TALLA 6",
+        "category": "Ropa",
+        "stock": 3,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-000041",
+        "name": "CINTURON PIEL",
+        "price": 25000.0,
+        "description": "UNICA",
+        "category": "Accesorios",
+        "stock": 5,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-000044",
+        "name": "COLLAR LARGO",
+        "price": 18000.0,
+        "description": "PLATA",
+        "category": "Accesorios",
+        "stock": 2,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-1997",
+        "name": "CONJUNTO DAMA",
+        "price": 240000.0,
+        "description": "PANTALON BOTA CAMPANA TALLA M TELA LINO NEGRO",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-5314",
+        "name": "CONJUNTO DAMA",
+        "price": 250000.0,
+        "description": "TALLA M MARRON PALAZZO TOP",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03968",
+        "name": "CONJUNTO DAMA",
+        "price": 120000.0,
+        "description": "NEGRO TALLA M",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03993",
+        "name": "CONJUNTO DAMA",
+        "price": 150000.0,
+        "description": "CHALECO/PALAZZO TALLA XL BEIGE",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-000062",
+        "name": "CONJUNTO DAMA",
+        "price": 150000.0,
+        "description": "FLORES BORDADAS BEIGE TALLA M/L",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-000061",
+        "name": "CONJUNTO DAMA",
+        "price": 140000.0,
+        "description": "PALAZZO / TOP VINO TINTO TALLA M/L",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-000065",
+        "name": "CONJUNTO DAMA",
+        "price": 150000.0,
+        "description": "PALAZZO TOP CUELLO ALTO BLANCO TALLA L/XL",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-000063",
+        "name": "CONJUNTO DAMA",
+        "price": 150000.0,
+        "description": "PALAZZO TOP CHALECO MARRON RAYAS BLANCAS TALLA S/M",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-000064",
+        "name": "CONJUNTO DAMA",
+        "price": 150000.0,
+        "description": "PALAZZO CHALECO BLANCO TALLA M/L",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-000066",
+        "name": "CONJUNTO DAMA",
+        "price": 150000.0,
+        "description": "PALAZZO STRAPPLE AZUL CLARO TALLA L/XL",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03976",
+        "name": "CONJUNTO DEPORTIVO",
+        "price": 45000.0,
+        "description": "UNISEX 10 AÑOS SUETER MANGA LARGA MONO AZUL",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-000009",
+        "name": "CONJUNTO PUNTO",
+        "price": 90000.0,
+        "description": "T/U BEIGE",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-00038",
+        "name": "CREMA",
+        "price": 61000.0,
+        "description": "VICTORIA SECRETS",
+        "category": "Accesorios",
+        "stock": 14,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "510006",
+        "name": "CROP TOP",
+        "price": 15000.0,
+        "description": "GRIS CON SOLES T/L",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-0138",
+        "name": "CROP TOP",
+        "price": 30000.0,
+        "description": "TELA FRANELA T/U 2 BLANCAS 1 MARRÓN 1 VERDE AGUA",
+        "category": "Ropa",
+        "stock": 4,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-02908",
+        "name": "CROP TOP",
+        "price": 30000.0,
+        "description": "COLOR NEGRO T/L",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03901",
+        "name": "CROP TOP",
+        "price": 20000.0,
+        "description": "COLOR VERDE OLIVA TALLA 10 AÑOS",
+        "category": "Ropa",
+        "stock": 0,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-1925",
+        "name": "CROP TOP",
+        "price": 50000.0,
+        "description": "BEIGE TALLA S TIRAS TEJIDAS",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-000023",
+        "name": "FALDA CORTA",
+        "price": 35000.0,
+        "description": "T/S",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-000022",
+        "name": "FALDA LARGA",
+        "price": 45000.0,
+        "description": "T/U",
+        "category": "Ropa",
+        "stock": 3,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03949",
+        "name": "FALDA SHORT DAMA",
+        "price": 30000.0,
+        "description": "EFECTO LINO",
+        "category": "Ropa",
+        "stock": 4,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "02804",
+        "name": "FRANELA",
+        "price": 30000.0,
+        "description": "BLANCA CON DIBUJOS Y LETRAS VINOTINTOS T/M",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "02708",
+        "name": "FRANELA",
+        "price": 45000.0,
+        "description": "COLOR BLANCO CON TURQUESA TIPO PLAYERA T/S",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-02803",
+        "name": "FRANELA",
+        "price": 35000.0,
+        "description": "COLOR BLANCO CON RAYAS NEGRAS T/XL",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-02904",
+        "name": "FRANELA",
+        "price": 25000.0,
+        "description": "BLANCA CON NEGRA TIPO HIPPIE T/XL",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-02902",
+        "name": "FRANELA",
+        "price": 30000.0,
+        "description": "COLOR NEGRO T/M",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-02903",
+        "name": "FRANELA",
+        "price": 45000.0,
+        "description": "COLOR BEIGE T/M",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-02907",
+        "name": "FRANELA",
+        "price": 30000.0,
+        "description": "COLOR MARRÓN T/M",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-02905",
+        "name": "FRANELA",
+        "price": 25000.0,
+        "description": "TRANSPARENCIA NEGRA CON BLANCA T/S",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-08905",
+        "name": "FRANELA",
+        "price": 25000.0,
+        "description": "COLOR AZUL MARINO T/S",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-02909",
+        "name": "FRANELA",
+        "price": 20000.0,
+        "description": "UNISEX AZUL OSCURO TALLA 10 AÑOS",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03906",
+        "name": "FRANELA",
+        "price": 20000.0,
+        "description": "COLOR BLANCA CON CHICA NEGRA TALLA 9 AÑOS",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03904",
+        "name": "FRANELA",
+        "price": 20000.0,
+        "description": "AZUL CELESTE TALLA/M",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03903",
+        "name": "FRANELA",
+        "price": 30000.0,
+        "description": "COLOR NEGRO CON EMOJIS DE ELECTRICIDAD AZUL Y ROJO T/L",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03931",
+        "name": "FRANELA",
+        "price": 20000.0,
+        "description": "COLOR ROSADO Y AZUL TIPO HIPPIE TALLA 7 AÑOS",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03930",
+        "name": "FRANELA",
+        "price": 20000.0,
+        "description": "COLOR BLANCO Y NEGRO TALLA 9 AÑOS",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03908",
+        "name": "FRANELA",
+        "price": 20000.0,
+        "description": "COLOR ROSADOCON BLANCO TIPO HIPPIE TALLA S",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03909",
+        "name": "FRANELA",
+        "price": 20000.0,
+        "description": "COLOR ROSADA LETRAS BLANCA TALLA 14 AÑOS",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03910",
+        "name": "FRANELA",
+        "price": 30000.0,
+        "description": "COLOR VERDE MILITAR ESTAMPADO BLANCO Y NEGRO T/S",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03911",
+        "name": "FRANELA",
+        "price": 25000.0,
+        "description": "COLOR ROSA CON ESTAMPADO VIOLETA OSCURO T 13 AÑOS",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03913",
+        "name": "FRANELA",
+        "price": 20000.0,
+        "description": "COLOR BLANCO Y VINOTINTO TALLA 14 AÑOS",
+        "category": "Ropa",
+        "stock": 0,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03954",
+        "name": "FRANELA  UNISEX",
+        "price": 30000.0,
+        "description": "TALLA M AZUL",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "02807",
+        "name": "FRANELA CABALLERO",
+        "price": 30000.0,
+        "description": "SIN MANGAS COLOR NEGRO CON LETRAS BLANCAS T/M",
+        "category": "Ropa",
+        "stock": 0,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "02805",
+        "name": "FRANELA CABALLERO",
+        "price": 25000.0,
+        "description": "COLOR AMARILLO PASTEL LETRAS T/L",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "02809",
+        "name": "FRANELA CABALLERO",
+        "price": 45000.0,
+        "description": "COLOR NEGRO-BLANCO-VERDE T/S",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "02808",
+        "name": "FRANELA CABALLERO",
+        "price": 35000.0,
+        "description": "AZUL CELESTE T/S",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "02901",
+        "name": "FRANELA CABALLERO",
+        "price": 30000.0,
+        "description": "BLANCA CON PALMERA NEGRA T/M",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03936",
+        "name": "FRANELA CABALLERO",
+        "price": 30000.0,
+        "description": "VERDE TALLA XL",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03937",
+        "name": "FRANELA CABALLERO",
+        "price": 40000.0,
+        "description": "COLOR ROJO TALLA  L",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03950",
+        "name": "FRANELA CABALLERO",
+        "price": 30000.0,
+        "description": "ROJA 2XL",
+        "category": "Ropa",
+        "stock": 0,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03952",
+        "name": "FRANELA CABALLERO",
+        "price": 30000.0,
+        "description": "TALLA XL NEGRA",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03963",
+        "name": "FRANELA CABALLERO",
+        "price": 30000.0,
+        "description": "TALLA L BLANCO NEGRO",
+        "category": "Ropa",
+        "stock": 0,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03970",
+        "name": "FRANELA CABALLERO",
+        "price": 40000.0,
+        "description": "TALLA L BLANCA GRIS",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03984",
+        "name": "FRANELA CABALLERO",
+        "price": 30000.0,
+        "description": "BLANCO/NEGRO TALLA M",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03986",
+        "name": "FRANELA CABALLERO",
+        "price": 25000.0,
+        "description": "NEW YORK NARANJA TALLA XL",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03969",
+        "name": "FRANELA DAMA",
+        "price": 40000.0,
+        "description": "TALLA XL BLANCA OSO",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03905",
+        "name": "FRANELA MASCULINA",
+        "price": 30000.0,
+        "description": "COLOR TURQUESA T/L",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03951",
+        "name": "FRANELA NIÑO",
+        "price": 30000.0,
+        "description": "TALLA 16 AÑOS NEGRA",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03966",
+        "name": "FRANELA UNISEX",
+        "price": 40000.0,
+        "description": "NEGRA TALLA XL",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03941",
+        "name": "FRANELAS UNISEX",
+        "price": 40000.0,
+        "description": "OVERSIZED DIFERENTES TALLAS",
+        "category": "Ropa",
+        "stock": 42,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-25427",
+        "name": "JEAN PALAZO PEDRERIA",
+        "price": 180000.0,
+        "description": "PALAZO DE PREDRERIA COLOR CLARO MARCA GARAY BASTANTE PIEDRAS TALLA12",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-25381",
+        "name": "JEANS BOYFRIEND",
+        "price": 120000.0,
+        "description": "BRONFRIENS AZUL PRELAVADO TALLA 8 MARCA GARAY",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-25363",
+        "name": "JEANS PALAZO",
+        "price": 140000.0,
+        "description": "PALAZO JEANS DE POCA PIEDRA TALLA 6",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-",
+        "name": "JEANS PALAZO",
+        "price": 120000.0,
+        "description": "PALASO DESVAIDO EN LA INGLE TALLA 12 MARCA GARAY",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-25442",
+        "name": "JEANS SKINNI",
+        "price": 100000.0,
+        "description": "SKINI CLASICO AZUL OSCURO TALLA 10 MARCA GARAY",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-25421",
+        "name": "JEANS SKINNI",
+        "price": 100000.0,
+        "description": "SKINNI AZUL PRELAVADO CON DESGASTE SOLO EN EL DERECHO TALLA 14 MARCA GARAY",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-25404",
+        "name": "JEANS SKINNI",
+        "price": 100000.0,
+        "description": "SKINNI AZUL OSCURO TALLA 12 MARCA GARAY",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-25422",
+        "name": "JEANS SKINNI",
+        "price": 100000.0,
+        "description": "SKINNI AZUL OSCURO TALLA 10 MARCA GARAY",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03982",
+        "name": "LEGGIN DAMA",
+        "price": 40000.0,
+        "description": "TALLA XL",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03923",
+        "name": "MONO",
+        "price": 25000.0,
+        "description": "TALLA M COLOR AZUL MARCA SPEED",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03922",
+        "name": "MONO",
+        "price": 25000.0,
+        "description": "TALLA M VERDE",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-25409",
+        "name": "PALAZO JEANS",
+        "price": 140000.0,
+        "description": "PALAZO JEANS DE PEDRERIA N FORMA DE DIAAMNTE TALLA 10 MARCA GARAY",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-4581",
+        "name": "PANTALON CABALLERO",
+        "price": 120000.0,
+        "description": "BLUE JEAN OSCURO/PRE-LAVADO TALLA 36",
+        "category": "Ropa",
+        "stock": 2,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-8675",
+        "name": "PANTALON CABALLERO",
+        "price": 120000.0,
+        "description": "BEIGE TALLA 36",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-8439",
+        "name": "PANTALON CABALLERO",
+        "price": 120000.0,
+        "description": "NEGRO TALLA 34 TALLA 36",
+        "category": "Ropa",
+        "stock": 2,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-2936",
+        "name": "PANTALON CABALLERO",
+        "price": 160000.0,
+        "description": "CON CORREA COLOR PANA ACANALADA",
+        "category": "Ropa",
+        "stock": 0,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03983",
+        "name": "PANTALON CABALLERO",
+        "price": 80000.0,
+        "description": "DE VESTIR BEIGE TALLA 30 TALLA 34",
+        "category": "Ropa",
+        "stock": 2,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-1206",
+        "name": "PANTALON DAMA",
+        "price": 130000.0,
+        "description": "PALAZZO BLANCO TALLA 10 SEDA",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-0191",
+        "name": "PANTALON DAMA",
+        "price": 50000.0,
+        "description": "TALLA M EFECTO CUERINA",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-000013",
+        "name": "PANTALON ESTAMPADO",
+        "price": 45000.0,
+        "description": "T/U",
+        "category": "Ropa",
+        "stock": 2,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-000012",
+        "name": "PANTALON LINO",
+        "price": 55000.0,
+        "description": "T/U LISO",
+        "category": "Ropa",
+        "stock": 2,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03991",
+        "name": "PANTALON NIÑA",
+        "price": 70000.0,
+        "description": "BLUE JEAN BOTA ABIERTA TALLA 12",
+        "category": "Ropa",
+        "stock": 0,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03992",
+        "name": "PANTALON NIÑA",
+        "price": 70000.0,
+        "description": "TALLA 8 BLUE JEAN",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-000026",
+        "name": "PANTALON VAQUERO",
+        "price": 55000.0,
+        "description": "T/38",
+        "category": "Ropa",
+        "stock": 3,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-000027",
+        "name": "PANTALON VAQUERO",
+        "price": 55000.0,
+        "description": "T/40",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-000028",
+        "name": "PANTALON VAQUERO",
+        "price": 55000.0,
+        "description": "T/42",
+        "category": "Ropa",
+        "stock": 2,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03932",
+        "name": "PANTALONETA CABALLERO",
+        "price": 20000.0,
+        "description": "MOSTAZA TALLA L",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03920",
+        "name": "PANTALONETA CABALLERO",
+        "price": 20000.0,
+        "description": "TALLA M COLOR NEGRO BLANCO",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03918",
+        "name": "PANTALONETA CABALLERO",
+        "price": 20000.0,
+        "description": "TALLA XL COLOR AMARILLO",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03915",
+        "name": "PANTALONETA CABALLERO",
+        "price": 20000.0,
+        "description": "TALLA S BLANCO VERDE",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03929",
+        "name": "PANTALONETA NIÑO",
+        "price": 20000.0,
+        "description": "COLOR LADRILLO TALLA 13 AÑOS",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03928",
+        "name": "PANTALONETA NIÑO",
+        "price": 20000.0,
+        "description": "LICRA/NEW YORK TALLA 15 AÑOS",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-000042",
+        "name": "PAÑUELO SEDA",
+        "price": 15000.0,
+        "description": "ESTAMPADO",
+        "category": "Accesorios",
+        "stock": 4,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-000043",
+        "name": "PENDIENTES ARO",
+        "price": 12000.0,
+        "description": "DORADO",
+        "category": "Accesorios",
+        "stock": 5,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-031002",
+        "name": "PERFUME ADIDAS masculino",
+        "price": 540000.0,
+        "description": "Adidas caja negra  masculino",
+        "category": "PERFUMES",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-031004",
+        "name": "PERFUMEN 360 RED CABALLERO",
+        "price": 66000.0,
+        "description": "PERFUME 360 ROJO CABALLERO",
+        "category": "PERFUMES",
+        "stock": 0,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-031000",
+        "name": "PERFUMRN DE DAMA",
+        "price": 60000.0,
+        "description": "perfumen de dama DOLLY caja azul cara de Dolly en la caja",
+        "category": "PERFUMES",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-000045",
+        "name": "PULSERA HILO",
+        "price": 8000.0,
+        "description": "VARIOS",
+        "category": "Accesorios",
+        "stock": 6,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-25385",
+        "name": "SEMI PALASO",
+        "price": 120000.0,
+        "description": "SEMI PALZO TALLA 10 MARCA GARY",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-000046",
+        "name": "SOMBRERO PAJA",
+        "price": 25000.0,
+        "description": "UNICA",
+        "category": "Accesorios",
+        "stock": 3,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-00037",
+        "name": "SPLASH VICTORIA SECRETS",
+        "price": 61000.0,
+        "description": "FRAGANCIAS",
+        "category": "Accesorios",
+        "stock": 11,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03967",
+        "name": "SUETER CABALLERO",
+        "price": 50000.0,
+        "description": "MANGA CORTA CON CUELLO TEJIDO TALLA  L NEGRA",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03985",
+        "name": "SUETER CABALLERO",
+        "price": 50000.0,
+        "description": "MANGA CORTA TEJIDO BLANCO TALLA XL MARRON TALLA L",
+        "category": "Ropa",
+        "stock": 2,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03959",
+        "name": "SUETER DAMA",
+        "price": 30000.0,
+        "description": "MANGA LARGA TELA ACANALADA TALLA L",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03938",
+        "name": "SUETER NIÑA",
+        "price": 35000.0,
+        "description": "CUELLO TORTUGA TALLA 4 AÑOS BLANCA",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03940",
+        "name": "SUETER NIÑO",
+        "price": 30000.0,
+        "description": "MANGA LARGA CAPUCHA BLANCO TALLA 12 A",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03948",
+        "name": "TOP CON MANGAS",
+        "price": 40000.0,
+        "description": "CON MANGA CON CUELLO TALLA M",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03946",
+        "name": "TOP DAMA",
+        "price": 40000.0,
+        "description": "SIN MANGA TEJIDO",
+        "category": "Ropa",
+        "stock": 6,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03973",
+        "name": "TOP DAMA",
+        "price": 45000.0,
+        "description": "SIN MANGAS FLOREADO TALLA L",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03988",
+        "name": "TOP DAMA",
+        "price": 30000.0,
+        "description": "TALLA L FUCSIA TRANSPARENTE",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03987",
+        "name": "TOP DAMA",
+        "price": 30000.0,
+        "description": "COLOR VIOLETA TALLA S",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-000020",
+        "name": "TOP LENCERO",
+        "price": 25000.0,
+        "description": "T/U",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03933",
+        "name": "TOP NIÑA",
+        "price": 30000.0,
+        "description": "TALLA 12 AÑOS ROSA",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PRO 031006",
+        "name": "TOPS FENNYX",
+        "price": 15000.0,
+        "description": "",
+        "category": "Ropa",
+        "stock": 5,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-000018",
+        "name": "VESTIDO BLANCO",
+        "price": 45000.0,
+        "description": "T/M",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-000011",
+        "name": "VESTIDO CAMISERO",
+        "price": 55000.0,
+        "description": "T/U LISO",
+        "category": "Ropa",
+        "stock": 2,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-000014",
+        "name": "VESTIDO CORTO",
+        "price": 55000.0,
+        "description": "T/S",
+        "category": "Ropa",
+        "stock": 2,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-000004",
+        "name": "VESTIDO CORTO LINO",
+        "price": 60000.0,
+        "description": "T/U (Varios)",
+        "category": "Ropa",
+        "stock": 2,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-1595",
+        "name": "VESTIDO DAMA",
+        "price": 165000.0,
+        "description": "STRAPLE TALLA M COLOR BEIGE",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03947",
+        "name": "VESTIDO DAMA",
+        "price": 60000.0,
+        "description": "BEIGE CON NEGRO TALLA L",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-000015",
+        "name": "VESTIDO ENCAJE",
+        "price": 65000.0,
+        "description": "T/L",
+        "category": "Ropa",
+        "stock": 2,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-000002",
+        "name": "VESTIDO ESTAMPADO",
+        "price": 20000.0,
+        "description": "T/U",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-000016",
+        "name": "VESTIDO FIESTA",
+        "price": 75000.0,
+        "description": "T/L",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-000007",
+        "name": "VESTIDO HILO",
+        "price": 55000.0,
+        "description": "T/U",
+        "category": "Ropa",
+        "stock": 2,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-000003",
+        "name": "VESTIDO LARGO ESTAMPADO",
+        "price": 55000.0,
+        "description": "T/U (Varios)",
+        "category": "Ropa",
+        "stock": 2,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-000005",
+        "name": "VESTIDO LARGO LINO",
+        "price": 65000.0,
+        "description": "T/U",
+        "category": "Ropa",
+        "stock": 2,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-000017",
+        "name": "VESTIDO NEGRO",
+        "price": 55000.0,
+        "description": "T/L",
+        "category": "Ropa",
+        "stock": 2,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-000010",
+        "name": "VESTIDO PUNTO",
+        "price": 45000.0,
+        "description": "T/U LISO",
+        "category": "Ropa",
+        "stock": 2,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "02806",
+        "name": "VESTIDO STRAPPLE",
+        "price": 45000.0,
+        "description": "COLOR VIOLETA OSCURO CON ELASTICOS T/S",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-000006",
+        "name": "VESTIDO TUL BORDADO",
+        "price": 85000.0,
+        "description": "T/U",
+        "category": "Ropa",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-000021",
+        "name": "VESTIDO VUELO",
+        "price": 65000.0,
+        "description": "T/S",
+        "category": "Ropa",
+        "stock": 2,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-000001",
+        "name": "ZAPATOS",
+        "price": 1000.0,
+        "description": "TALLA S",
+        "category": "Calzado",
+        "stock": 7,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-000036",
+        "name": "ZAPATOS TACON",
+        "price": 65000.0,
+        "description": "T/37",
+        "category": "Calzado",
+        "stock": 2,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-031003",
+        "name": "perfume BLUE",
+        "price": 660000.0,
+        "description": "CAJA AZUL CELESTE BLUE",
+        "category": "PERFUMES",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03998",
+        "name": "perfume GOOD dama",
+        "price": 66000.0,
+        "description": "perfume HOLLISTER  FELIN GOOD dama caja rosada morada en degrade",
+        "category": "PERFUMES",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03996",
+        "name": "perfume NOIR caballero",
+        "price": 66000.0,
+        "description": "PERFUME SEXY SECRET NOIR CABALLERO CAJA NEGRA",
+        "category": "PERFUMES",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03997",
+        "name": "perfume PARIS DAMA",
+        "price": 66000.0,
+        "description": "WITH LOVE FROM PARIS caja rosada prefume dama",
+        "category": "PERFUMES",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-03999",
+        "name": "perfume TOMMY",
+        "price": 60000.0,
+        "description": "PERFUME TOMMY DE DAMA",
+        "category": "PERFUMES",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD-031001",
+        "name": "perfume de dama CANCAN",
+        "price": 77000.0,
+        "description": "PERFUMEN CAJA BLANCA CANCAN PARIA HILTON",
+        "category": "PERFUMES",
+        "stock": 1,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "PROD 031007",
+        "name": "zapatos",
+        "price": 80000.0,
+        "description": "botas deportivas",
+        "category": "Calzado",
+        "stock": 8,
+        "active": true,
+        "image_path": ""
+    }
+]

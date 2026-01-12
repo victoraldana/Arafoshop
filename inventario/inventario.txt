@@ -1,0 +1,1821 @@
+
+1.   JEANS SKINNY
+   └ Código: PROD-25429
+   └ Descripción: SKINNI CON ROTULADOS EN VOLCILLOS TRACEROS 
+TALLA 14 
+MARCA GARAY 
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 100.000 | Valor Stock: $ 100.000
+
+2. 031005
+   └ Código: PROD-000226
+   └ Descripción: bodys fennyx 
+   └ Categoría: Ropa
+   └ Stock: 10 (Mín: 0) ✅
+   └ Precio: $ 20.000 | Valor Stock: $ 200.000
+
+3. ABRIGO PAÑO
+   └ Código: 2222
+   └ Descripción: T/M
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 95.000 | Valor Stock: $ 95.000
+
+4. BAGGY TORERO 
+   └ Código: PROD-25436
+   └ Descripción: TORERO MARCA GARAY 
+TALLA 14
+   └ Categoría: Ropa
+   └ Stock: 2 (Mín: 0) ✅
+   └ Precio: $ 110.000 | Valor Stock: $ 220.000
+
+5. BLAZER CORTO
+   └ Código: PROD-03934
+   └ Descripción: ROJO XL
+NEGRO XL
+NEGRO L 
+   └ Categoría: Ropa
+   └ Stock: 3 (Mín: 0) ✅
+   └ Precio: $ 60.000 | Valor Stock: $ 180.000
+
+6. BLUE JEAN CABALLERO
+   └ Código: PROD-03990
+   └ Descripción: TALLA 30
+COLOR NEGRO/AZUL OSCURO/AZUL CLARO
+   └ Categoría: Ropa
+   └ Stock: 3 (Mín: 0) ✅
+   └ Precio: $ 100.000 | Valor Stock: $ 300.000
+
+7. BLUE JEAN CABALLERO
+   └ Código: PROD-03981
+   └ Descripción: TALLA 32
+COLOR NEGRO/ AZUL CLARO/ AZUL OSCURO
+   └ Categoría: Ropa
+   └ Stock: 3 (Mín: 0) ✅
+   └ Precio: $ 100.000 | Valor Stock: $ 300.000
+
+8. BLUE JEAN CABALLERO
+   └ Código: PROD-03994
+   └ Descripción: TALLA 34
+COLOR NEGRO/AZUL CLARO/AZUL OSCURO
+   └ Categoría: Ropa
+   └ Stock: 3 (Mín: 0) ✅
+   └ Precio: $ 100.000 | Valor Stock: $ 300.000
+
+9. BLUE JEAN CABALLERO
+   └ Código: PROD-03995
+   └ Descripción: TALLA 36
+2 AZUL CLARO/ 
+1 AZUL OSCURO
+   └ Categoría: Ropa
+   └ Stock: 3 (Mín: 0) ✅
+   └ Precio: $ 100.000 | Valor Stock: $ 300.000
+
+10. BLUSA
+   └ Código: PROD-03902
+   └ Descripción: COLOR NEGRO CON MANGAS 3/4 CUELLO DE BANDEJA 
+T/S
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 30.000 | Valor Stock: $ 30.000
+
+11. BLUSA
+   └ Código: PROD-03907
+   └ Descripción: BLANCA MANGA CORTA 
+T/XS
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 30.000 | Valor Stock: $ 30.000
+
+12. BLUSA DAMA
+   └ Código: PROD-1781
+   └ Descripción: BEIGE
+LAZOS DELANTEROS
+TALLA L
+   └ Categoría: Ropa
+   └ Stock: 0 (Mín: 0) ⚠️ BAJO
+   └ Precio: $ 90.000 | Valor Stock: $ 0
+
+13. BLUSA DAMA
+   └ Código: PROD-1825
+   └ Descripción: SIN MANGAS
+NEGRA Y BLANCA
+TALLA S
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 50.000 | Valor Stock: $ 50.000
+
+14. BLUSA DAMA
+   └ Código: PROD-03939
+   └ Descripción: MANGA LARGA
+SEDA 
+TALLA S
+BLANCA
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 50.000 | Valor Stock: $ 50.000
+
+15. BLUSA DAMA
+   └ Código: PROD-03953
+   └ Descripción: AZUL
+MANGA LARGA 
+TALLA S
+   └ Categoría: Ropa
+   └ Stock: 0 (Mín: 0) ⚠️ BAJO
+   └ Precio: $ 30.000 | Valor Stock: $ 0
+
+16. BLUSA DAMA
+   └ Código: PROD-03955
+   └ Descripción: BORDADA
+AZUL CIELO
+TALLA S
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 30.000 | Valor Stock: $ 30.000
+
+17. BLUSA DAMA
+   └ Código: PROD-03958
+   └ Descripción: SIN MANGAS
+NARANJA BLANCO 
+TALLA M
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 35.000 | Valor Stock: $ 35.000
+
+18. BLUSA DAMA
+   └ Código: PROD-03979
+   └ Descripción: CON CUELLO
+AZUL
+TALLA L 
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 40.000 | Valor Stock: $ 40.000
+
+19. BLUSA ESTAMPADA
+   └ Código: PROD-000024
+   └ Descripción: T/M
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 40.000 | Valor Stock: $ 40.000
+
+20. BLUSA LISA
+   └ Código: PROD-000025
+   └ Descripción: T/L
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 35.000 | Valor Stock: $ 35.000
+
+21. BODY
+   └ Código: PROD-03924
+   └ Descripción: SIN MANGA COLOR MARRÓN T/U
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 25.000 | Valor Stock: $ 25.000
+
+22. BODY
+   └ Código: PROD-03921
+   └ Descripción: MANGA LARGA ANIMAL PRINT CUELLO CUADRADO TALLA ÚNICA
+   └ Categoría: Ropa
+   └ Stock: 0 (Mín: 0) ⚠️ BAJO
+   └ Precio: $ 30.000 | Valor Stock: $ 0
+
+23. BODY
+   └ Código: PROD-003912
+   └ Descripción: MANGA LARGA ANIMAL PRINT CUELLO TORTUGA TALLA ÚNICA
+   └ Categoría: Ropa
+   └ Stock: 0 (Mín: 0) ⚠️ BAJO
+   └ Precio: $ 30.000 | Valor Stock: $ 0
+
+24. BODY
+   └ Código: PROD-03919
+   └ Descripción: MANGA CORTA DE TIRANTES COLOR ROJO TALLA UNICA
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 25.000 | Valor Stock: $ 25.000
+
+25. BODY
+   └ Código: PROD-03917
+   └ Descripción: SIN MANGAS COLOR ROSA VIEJO TALLA U
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 25.000 | Valor Stock: $ 25.000
+
+26. BODY
+   └ Código: PROD-03914
+   └ Descripción: MANGA LARGA COLOR NEGRO DE PUNTOS BLANCOS  TALLA U
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 30.000 | Valor Stock: $ 30.000
+
+27. BODY
+   └ Código: PROD-03916
+   └ Descripción: MANGA LARGA CUELLO TORTUGA COLOR ROJO CON PUNTOS BLANCOS. T/U
+   └ Categoría: Ropa
+   └ Stock: 0 (Mín: 0) ⚠️ BAJO
+   └ Precio: $ 30.000 | Valor Stock: $ 0
+
+28. BODY DAMA
+   └ Código: PROD-8050
+   └ Descripción: TIRAS
+VERDE CON BEIGE 
+TALLA L 
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 110.000 | Valor Stock: $ 110.000
+
+29. BODY DAMA
+   └ Código: PROD-0211
+   └ Descripción: AZUL SIN MANGAS
+TALLA UNICA
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 40.000 | Valor Stock: $ 40.000
+
+30. BODY DAMA
+   └ Código: PROD-03944
+   └ Descripción: SPORT
+TALLA S
+NEGRO  Y ROJO
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 30.000 | Valor Stock: $ 30.000
+
+31. BOLSO
+   └ Código: PROD-03925
+   └ Descripción: HELLO KITTY
+TOTE BAG
+   └ Categoría: Accesorios
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 30.000 | Valor Stock: $ 30.000
+
+32. BOLSO 
+   └ Código: PROD-03926
+   └ Descripción: TOTE BAG 
+HELLO KITTY
+   └ Categoría: Accesorios
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 30.000 | Valor Stock: $ 30.000
+
+33. BOLSO GRANDE
+   └ Código: PROD-000039
+   └ Descripción: CUERO
+   └ Categoría: Accesorios
+   └ Stock: 4 (Mín: 0) ✅
+   └ Precio: $ 85.000 | Valor Stock: $ 340.000
+
+34. BOLSO PEQUEÑO
+   └ Código: PROD-000040
+   └ Descripción: TELA
+   └ Categoría: Accesorios
+   └ Stock: 2 (Mín: 0) ✅
+   └ Precio: $ 45.000 | Valor Stock: $ 90.000
+
+35. BOLSOS VICTORIA
+   └ Código: PROD-00048
+   └ Descripción: TOTE BAG
+VICTORIA SECRETS
+   └ Categoría: Accesorios
+   └ Stock: 2 (Mín: 0) ✅
+   └ Precio: $ 100.000 | Valor Stock: $ 200.000
+
+36. BUZO
+└ Código: PROD-02906
+   └ Descripción: MANGA LARGA UNISEX COLOR NEGRO
+T/S 
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 40.000 | Valor Stock: $ 40.000
+
+37. BUZO NIÑA
+   └ Código: PROD-000178
+   └ Descripción: MANGA LARGA
+LILA
+TALLA 12 AÑOS
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 30.000 | Valor Stock: $ 30.000
+
+38. BUZO UNISEX
+   └ Código: PROD-03956
+   └ Descripción: CON CAPUCHA/ MANGA CORTA
+BEIGE/ NEGRO
+   └ Categoría: Ropa
+   └ Stock: 0 (Mín: 0) ⚠️ BAJO
+   └ Precio: $ 30.000 | Valor Stock: $ 0
+
+39. CAMISA
+   └ Código: 00281
+   └ Descripción: CAMISA AZUL CON LETRAS 
+T/M 
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 30.000 | Valor Stock: $ 30.000
+
+40. CAMISA
+   └ Código: 02802
+   └ Descripción: BLANCA CARA COREANA T/S
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 30.000 | Valor Stock: $ 30.000
+
+41. CAMISA
+   └ Código: 01792
+   └ Descripción: COLOR PERLA CON TIGER T/U
+   └ Categoría: Sin categoría
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 30.000 | Valor Stock: $ 30.000
+
+42. CAMISA
+   └ Código: 0280
+   └ Descripción: COLOR NEGRO CON O.V.N.I
+T/S
+
+   └ Categoría: Sin categoría
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 30.000 | Valor Stock: $ 30.000
+
+43. CAMISA
+   └ Código: 01791
+   └ Descripción: COLOR GRIS CON AGUACTE
+T/U
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 30.000 | Valor Stock: $ 30.000
+
+44. CAMISA
+   └ Código: 0179
+   └ Descripción: COLOR GRIS CON MICKEY MOUSE
+T/U
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 30.000 | Valor Stock: $ 30.000
+
+45. CAMISA 
+   └ Código: 5109
+   └ Descripción: AZUL MARINO T/L 
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 25.000 | Valor Stock: $ 25.000
+
+46. CAMISA CABALLERO
+   └ Código: 000048
+   └ Descripción: MANGA LARGA
+COLOR MOSTAZA
+T/L
+   └ Categoría: Ropa
+   └ Stock: 0 (Mín: 0) ⚠️ BAJO
+   └ Precio: $ 80.000 | Valor Stock: $ 0
+
+47. CAMISA CABALLERO
+   └ Código: PROD-1604
+   └ Descripción: MANGA CORTA
+XL
+VERDE CON CUADROS NEGROS 
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 88.000 | Valor Stock: $ 88.000
+
+48. CAMISA CABALLERO
+   └ Código: PROD-7310
+   └ Descripción: TALLA M
+MANGA CORTA
+ESTAMPADA VERDE
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 108.000 | Valor Stock: $ 108.000
+
+49. CAMISA CABALLERO
+   └ Código: PROD-000047
+   └ Descripción: TALLA M
+COLOR AZUL
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 50.000 | Valor Stock: $ 50.000
+
+50. CAMISA CABALLERO
+   └ Código: PROD-3496
+   └ Descripción: TALLA M
+CUADROS VINO Y BLANCO
+TALLA L
+CUADROS MARRONES AZUL
+   └ Categoría: Ropa
+   └ Stock: 2 (Mín: 0) ✅
+   └ Precio: $ 95.000 | Valor Stock: $ 190.000
+
+51. CAMISA CABALLERO
+   └ Código: PROD-01726
+   └ Descripción:  TELA LINO
+MANGA LARGA /CUELLO MAO
+TALLA L/ AMARILLA
+TALLA S/ BEIGE
+   └ Categoría: Ropa
+   └ Stock: 2 (Mín: 0) ✅
+   └ Precio: $ 75.000 | Valor Stock: $ 150.000
+
+52. CAMISA CABALLERO
+   └ Código: PROD-049
+   └ Descripción: BLANCA MANGA LARGA 
+TALLA  L
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 105.000 | Valor Stock: $ 105.000
+
+53. CAMISA CABALLERO
+   └ Código: PROD-03957
+   └ Descripción: MANGA CORTA
+NEGRA
+TALLA S
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 30.000 | Valor Stock: $ 30.000
+
+54. CAMISA CABALLERO
+   └ Código: PROD-03965
+   └ Descripción: MANGA CORTA
+TALLA XL
+PALMERAS 
+BLANCO/NEGRO
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 45.000 | Valor Stock: $ 45.000
+
+55. CAMISA CABALLERO
+   └ Código: PROD-03974
+   └ Descripción: MANGA LARGA
+CUELLO MAO
+TALLA M
+   └ Categoría: Ropa
+   └ Stock: 0 (Mín: 0) ⚠️ BAJO
+   └ Precio: $ 50.000 | Valor Stock: $ 0
+
+56. CAMISA CABALLERO
+   └ Código: PROD-03975
+   └ Descripción: MANGA LARGA
+AZUL CON PUNTOS BORDADOS 
+TALLA M
+   └ Categoría: Sin categoría
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 80.000 | Valor Stock: $ 80.000
+
+57. CAMISA CABALLERO
+   └ Código: PROD-03980
+   └ Descripción: TALLA S
+VERDE HIPPIE
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 35.000 | Valor Stock: $ 35.000
+
+58. CAMISA DAMA
+   └ Código: PROD-1358
+   └ Descripción: MANGA LARGA CORTA
+BEIGE 
+TALLA M
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 60.000 | Valor Stock: $ 60.000
+
+59. CAMISA DAMA
+   └ Código: PROD-1392
+   └ Descripción: MANGA LARGA
+TALLA M 
+BEIGE TIPO CORSET
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 60.000 | Valor Stock: $ 60.000
+
+60. CAMISA DAMA
+   └ Código: PROD-1031
+   └ Descripción: MANGA LARGA 
+BEIGE
+TALLA S 
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 60.000 | Valor Stock: $ 60.000
+
+61. CAMISA ESTAMPADA
+   └ Código: PROD-000008
+   └ Descripción: T/U MANGA LARGA
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 45.000 | Valor Stock: $ 45.000
+
+62. CAMISA NIÑO
+   └ Código: PROD-03977
+   └ Descripción: TALLA 14 AÑOS
+BEIGE
+CON CUELLO/MANGA CORTA 
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 35.000 | Valor Stock: $ 35.000
+
+63. CAMISA SEDA
+   └ Código: PROD-000019
+   └ Descripción: T/XL
+   └ Categoría: Ropa
+   └ Stock: 2 (Mín: 0) ✅
+   └ Precio: $ 55.000 | Valor Stock: $ 110.000
+
+64. CAMISETA ALGODON
+   └ Código: PROD-000033
+   └ Descripción: T/S
+   └ Categoría: Ropa
+   └ Stock: 5 (Mín: 0) ✅
+   └ Precio: $ 15.000 | Valor Stock: $ 75.000
+
+65. CAMISETA BASICA
+   └ Código: PROD-000034
+   └ Descripción: T/M
+   └ Categoría: Ropa
+   └ Stock: 3 (Mín: 0) ✅
+   └ Precio: $ 15.000 | Valor Stock: $ 45.000
+
+66. CAMISETA DIBUJO
+   └ Código: PROD-000035
+   └ Descripción: T/L
+   └ Categoría: Ropa
+   └ Stock: 6 (Mín: 0) ✅
+   └ Precio: $ 20.000 | Valor Stock: $ 120.000
+
+67. CARDIGAN DAMA
+   └ Código: PROD-03935
+   └ Descripción: BLANCO
+TALLA S
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 30.000 | Valor Stock: $ 30.000
+
+68. CARDIGAN DAMA
+   └ Código: PROD-03945
+   └ Descripción: CORTO
+BEIGE 
+TALLA M
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 35.000 | Valor Stock: $ 35.000
+
+69. CARDIGAN DAMA
+   └ Código: PROD-03960
+   └ Descripción: SIN MANGAS
+BEIGE
+TALLA XL
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 50.000 | Valor Stock: $ 50.000
+
+70. CHALECO DAMA
+   └ Código: PROD-03971
+   └ Descripción: SIN MANGAS
+
+   └ Categoría: Ropa
+   └ Stock: 7 (Mín: 0) ✅
+   └ Precio: $ 50.000 | Valor Stock: $ 350.000
+
+71. CHALECO DAMA
+   └ Código: PROD-03972
+   └ Descripción: LARGO/SIN MANGAS
+NEGRO TALLA L
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 70.000 | Valor Stock: $ 70.000
+
+72. CHALECO DAMA
+   └ Código: PROD-03961
+   └ Descripción: LARGO/SIN MANGAS
+TALLA M
+COLOR BEIGE
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 70.000 | Valor Stock: $ 70.000
+
+73. CHAQUETA FINA
+   └ Código: PROD-000030
+   └ Descripción: T/S
+   └ Categoría: Ropa
+   └ Stock: 4 (Mín: 0) ✅
+   └ Precio: $ 35.000 | Valor Stock: $ 140.000
+
+74. CHAQUETA PUNTO
+   └ Código: PROD-000029
+   └ Descripción: T/M
+   └ Categoría: Ropa
+   └ Stock: 4 (Mín: 0) ✅
+   └ Precio: $ 45.000 | Valor Stock: $ 180.000
+
+75. CHEMISE CABALLERO
+   └ Código: PROD-5257
+   └ Descripción: TALLA L/ A RAYAS AMARILLAS 
+TALLA L/ BALCO RAYAS BEIGE 
+   └ Categoría: Ropa
+   └ Stock: 2 (Mín: 0) ✅
+   └ Precio: $ 80.000 | Valor Stock: $ 160.000
+
+76. CHEMISE CABALLERO
+   └ Código: PROD-5288
+   └ Descripción: BLANCA CON CIERRE 
+TALLA XL
+   └ Categoría: Ropa
+   └ Stock: 0 (Mín: 0) ⚠️ BAJO
+   └ Precio: $ 65.000 | Valor Stock: $ 0
+
+77. CHEMISE CABALLERO
+   └ Código: PROD-7682
+   └ Descripción: ROJA
+TALLA XL
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 65.000 | Valor Stock: $ 65.000
+
+78. CHEMISE CABALLERO
+   └ Código: PROD-5287
+   └ Descripción: ROJA
+TALLA XL
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 65.000 | Valor Stock: $ 65.000
+
+79. CHEMISE CABALLERO
+   └ Código: PROD-03942
+   └ Descripción: MARCA CHAMPS
+
+   └ Categoría: Ropa
+   └ Stock: 5 (Mín: 0) ✅
+   └ Precio: $ 40.000 | Valor Stock: $ 200.000
+
+80. CHEMISE CABALLERO
+   └ Código: PROD-03943
+   └ Descripción: ESTAMPADAS
+   └ Categoría: Ropa
+   └ Stock: 3 (Mín: 0) ✅
+   └ Precio: $ 40.000 | Valor Stock: $ 120.000
+
+81. CHEMISE CABALLERO
+   └ Código: PROD-03962
+   └ Descripción: TALLA L
+BALNCO/NEGRO
+   └ Categoría: Ropa
+   └ Stock: 0 (Mín: 0) ⚠️ BAJO
+   └ Precio: $ 40.000 | Valor Stock: $ 0
+
+82. CHEMISE CABALLERO
+   └ Código: PROD-03978
+   └ Descripción: RALPH LAUREN
+TALLA L
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 50.000 | Valor Stock: $ 50.000
+
+83. CHEMISE DAMA
+   └ Código: PROD-6928
+   └ Descripción: ROSADA
+TALLA M
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 40.000 | Valor Stock: $ 40.000
+
+84. CHORT DE BRILLOS CLARO 
+   └ Código: PROD-25440
+   └ Descripción: CHORT DE BRILLOS Y FLEQUILLO 
+MARCA GARAY
+TALLA 10
+TALLA 12
+TALLA 6
+   └ Categoría: Ropa
+   └ Stock: 3 (Mín: 0) ✅
+   └ Precio: $ 90 | Valor Stock: $ 270
+
+85. CINTURON PIEL
+   └ Código: PROD-000041
+   └ Descripción: UNICA
+   └ Categoría: Accesorios
+   └ Stock: 5 (Mín: 0) ✅
+   └ Precio: $ 25.000 | Valor Stock: $ 125.000
+
+86. COLLAR LARGO
+   └ Código: PROD-000044
+   └ Descripción: PLATA
+   └ Categoría: Accesorios
+   └ Stock: 2 (Mín: 0) ✅
+   └ Precio: $ 18.000 | Valor Stock: $ 36.000
+
+87. CONJUNTO DAMA
+   └ Código: PROD-1997
+   └ Descripción: PANTALON BOTA CAMPANA 
+TALLA M
+TELA LINO
+NEGRO
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 240.000 | Valor Stock: $ 240.000
+
+88. CONJUNTO DAMA
+   └ Código: PROD-5314
+   └ Descripción: TALLA M
+MARRON 
+PALAZZO TOP
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 250.000 | Valor Stock: $ 250.000
+
+89. CONJUNTO DAMA
+   └ Código: PROD-03968
+   └ Descripción: NEGRO
+TALLA M
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 120.000 | Valor Stock: $ 120.000
+
+90. CONJUNTO DAMA
+   └ Código: PROD-03993
+   └ Descripción: CHALECO/PALAZZO
+TALLA XL
+BEIGE
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 150.000 | Valor Stock: $ 150.000
+
+91. CONJUNTO DAMA
+   └ Código: PROD-000062
+   └ Descripción: FLORES BORDADAS
+BEIGE
+TALLA M/L
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 150.000 | Valor Stock: $ 150.000
+
+92. CONJUNTO DAMA
+   └ Código: PROD-000061
+   └ Descripción: PALAZZO / TOP
+VINO TINTO
+TALLA M/L
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 140.000 | Valor Stock: $ 140.000
+
+93. CONJUNTO DAMA
+   └ Código: PROD-000065
+   └ Descripción: PALAZZO
+TOP CUELLO ALTO
+BLANCO 
+TALLA L/XL
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 150.000 | Valor Stock: $ 150.000
+
+94. CONJUNTO DAMA
+   └ Código: PROD-000063
+   └ Descripción: PALAZZO TOP CHALECO
+MARRON 
+RAYAS BLANCAS
+TALLA S/M
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 150.000 | Valor Stock: $ 150.000
+
+95. CONJUNTO DAMA
+   └ Código: PROD-000064
+   └ Descripción: PALAZZO CHALECO 
+BLANCO
+TALLA M/L
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 150.000 | Valor Stock: $ 150.000
+
+96. CONJUNTO DAMA
+   └ Código: PROD-000066
+   └ Descripción: PALAZZO STRAPPLE 
+AZUL CLARO
+TALLA L/XL
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 150.000 | Valor Stock: $ 150.000
+
+97. CONJUNTO DEPORTIVO
+   └ Código: PROD-03976
+   └ Descripción: UNISEX
+ 10 AÑOS
+SUETER MANGA LARGA
+MONO 
+AZUL
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 45.000 | Valor Stock: $ 45.000
+
+98. CONJUNTO PUNTO
+   └ Código: PROD-000009
+   └ Descripción: T/U BEIGE
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 90.000 | Valor Stock: $ 90.000
+
+99. CREMA
+   └ Código: PROD-00038
+   └ Descripción: VICTORIA SECRETS 
+   └ Categoría: Accesorios
+   └ Stock: 14 (Mín: 0) ✅
+   └ Precio: $ 61.000 | Valor Stock: $ 854.000
+
+100. CROP TOP
+   └ Código: 510006
+   └ Descripción: GRIS CON SOLES T/L
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 15.000 | Valor Stock: $ 15.000
+
+101. CROP TOP
+   └ Código: PROD-0138
+   └ Descripción: TELA FRANELA 
+T/U 
+2 BLANCAS 
+1 MARRÓN 
+1 VERDE AGUA 
+   └ Categoría: Ropa
+   └ Stock: 4 (Mín: 0) ✅
+   └ Precio: $ 30.000 | Valor Stock: $ 120.000
+
+102. CROP TOP
+   └ Código: PROD-02908
+   └ Descripción: COLOR NEGRO
+T/L 
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 30.000 | Valor Stock: $ 30.000
+
+103. CROP TOP
+   └ Código: PROD-03901
+   └ Descripción: COLOR VERDE OLIVA
+TALLA 10 AÑOS
+   └ Categoría: Ropa
+   └ Stock: 0 (Mín: 0) ⚠️ BAJO
+   └ Precio: $ 20.000 | Valor Stock: $ 0
+
+104. CROP TOP
+   └ Código: PROD-1925
+   └ Descripción: BEIGE
+TALLA S
+TIRAS TEJIDAS
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 50.000 | Valor Stock: $ 50.000
+
+105. FALDA CORTA
+   └ Código: PROD-000023
+   └ Descripción: T/S
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 35.000 | Valor Stock: $ 35.000
+
+106. FALDA LARGA
+   └ Código: PROD-000022
+   └ Descripción: T/U
+   └ Categoría: Ropa
+   └ Stock: 3 (Mín: 0) ✅
+   └ Precio: $ 45.000 | Valor Stock: $ 135.000
+
+107. FALDA SHORT DAMA
+   └ Código: PROD-03949
+   └ Descripción: EFECTO LINO
+   └ Categoría: Ropa
+   └ Stock: 4 (Mín: 0) ✅
+   └ Precio: $ 30.000 | Valor Stock: $ 120.000
+
+108. FRANELA
+   └ Código: 02804
+   └ Descripción: BLANCA CON DIBUJOS Y LETRAS VINOTINTOS
+T/M 
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 30.000 | Valor Stock: $ 30.000
+
+109. FRANELA
+   └ Código: 02708
+   └ Descripción: COLOR BLANCO CON TURQUESA TIPO PLAYERA
+T/S 
+   └ Categoría: Sin categoría
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 45.000 | Valor Stock: $ 45.000
+
+110. FRANELA
+   └ Código: PROD-02803
+   └ Descripción: COLOR BLANCO CON RAYAS NEGRAS
+T/XL
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 35.000 | Valor Stock: $ 35.000
+
+111. FRANELA
+   └ Código: PROD-02904
+   └ Descripción: BLANCA CON NEGRA TIPO HIPPIE
+T/XL
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 25.000 | Valor Stock: $ 25.000
+
+112. FRANELA
+   └ Código: PROD-02902
+   └ Descripción: COLOR NEGRO
+T/M
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 30.000 | Valor Stock: $ 30.000
+
+113. FRANELA
+   └ Código: PROD-02903
+   └ Descripción: COLOR BEIGE
+T/M
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 45.000 | Valor Stock: $ 45.000
+
+114. FRANELA
+   └ Código: PROD-02907
+   └ Descripción: COLOR MARRÓN 
+T/M
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 30.000 | Valor Stock: $ 30.000
+
+115. FRANELA
+   └ Código: PROD-02905
+   └ Descripción: TRANSPARENCIA NEGRA CON BLANCA
+T/S
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 25.000 | Valor Stock: $ 25.000
+
+116. FRANELA
+   └ Código: PROD-08905
+   └ Descripción: COLOR AZUL MARINO
+T/S
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 25.000 | Valor Stock: $ 25.000
+
+117. FRANELA
+   └ Código: PROD-02909
+   └ Descripción: UNISEX AZUL OSCURO
+TALLA 10 AÑOS
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 20.000 | Valor Stock: $ 20.000
+
+118. FRANELA
+   └ Código: PROD-03906
+   └ Descripción: COLOR BLANCA CON CHICA NEGRA
+TALLA 9 AÑOS
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 20.000 | Valor Stock: $ 20.000
+
+119. FRANELA
+   └ Código: PROD-03904
+   └ Descripción: AZUL CELESTE TALLA/M
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 20.000 | Valor Stock: $ 20.000
+
+120. FRANELA
+   └ Código: PROD-03903
+   └ Descripción: COLOR NEGRO CON EMOJIS DE ELECTRICIDAD AZUL Y ROJO
+T/L
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 30.000 | Valor Stock: $ 30.000
+
+121. FRANELA
+   └ Código: PROD-03931
+   └ Descripción: COLOR ROSADO Y AZUL TIPO HIPPIE TALLA 7 AÑOS
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 20.000 | Valor Stock: $ 20.000
+
+122. FRANELA
+   └ Código: PROD-03930
+   └ Descripción: COLOR BLANCO Y NEGRO
+TALLA 9 AÑOS
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 20.000 | Valor Stock: $ 20.000
+
+123. FRANELA
+   └ Código: PROD-03908
+   └ Descripción: COLOR ROSADOCON BLANCO TIPO HIPPIE TALLA S
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 20.000 | Valor Stock: $ 20.000
+
+124. FRANELA
+   └ Código: PROD-03909
+   └ Descripción: COLOR ROSADA LETRAS BLANCA TALLA 14 AÑOS
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 20.000 | Valor Stock: $ 20.000
+
+125. FRANELA
+   └ Código: PROD-03910
+   └ Descripción: COLOR VERDE MILITAR ESTAMPADO BLANCO Y NEGRO T/S
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 30.000 | Valor Stock: $ 30.000
+
+126. FRANELA
+   └ Código: PROD-03911
+   └ Descripción: COLOR ROSA CON ESTAMPADO VIOLETA OSCURO T 13 AÑOS
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 25.000 | Valor Stock: $ 25.000
+
+127. FRANELA
+   └ Código: PROD-03913
+   └ Descripción: COLOR BLANCO Y VINOTINTO TALLA 14 AÑOS
+   └ Categoría: Ropa
+   └ Stock: 0 (Mín: 0) ⚠️ BAJO
+   └ Precio: $ 20.000 | Valor Stock: $ 0
+
+128. FRANELA  UNISEX
+   └ Código: PROD-03954
+   └ Descripción: TALLA M
+AZUL
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 30.000 | Valor Stock: $ 30.000
+
+129. FRANELA CABALLERO
+   └ Código: 02807
+   └ Descripción: SIN MANGAS 
+COLOR NEGRO CON LETRAS BLANCAS
+T/M
+   └ Categoría: Ropa
+   └ Stock: 0 (Mín: 0) ⚠️ BAJO
+   └ Precio: $ 30.000 | Valor Stock: $ 0
+
+130. FRANELA CABALLERO
+   └ Código: 02805
+   └ Descripción: COLOR AMARILLO PASTEL
+LETRAS 
+T/L 
+   └ Categoría: Sin categoría
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 25.000 | Valor Stock: $ 25.000
+
+131. FRANELA CABALLERO
+   └ Código: 02809
+   └ Descripción: COLOR NEGRO-BLANCO-VERDE
+T/S 
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 45.000 | Valor Stock: $ 45.000
+
+132. FRANELA CABALLERO
+   └ Código: 02808
+   └ Descripción: AZUL CELESTE 
+T/S 
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 35.000 | Valor Stock: $ 35.000
+
+133. FRANELA CABALLERO
+   └ Código: 02901
+   └ Descripción: BLANCA CON PALMERA NEGRA 
+T/M
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 30.000 | Valor Stock: $ 30.000
+
+134. FRANELA CABALLERO
+   └ Código: PROD-03936
+   └ Descripción: VERDE
+TALLA XL
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 30.000 | Valor Stock: $ 30.000
+
+135. FRANELA CABALLERO
+   └ Código: PROD-03937
+   └ Descripción: COLOR ROJO
+TALLA  L
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 40.000 | Valor Stock: $ 40.000
+
+136. FRANELA CABALLERO
+   └ Código: PROD-03950
+   └ Descripción: ROJA
+2XL
+   └ Categoría: Ropa
+   └ Stock: 0 (Mín: 0) ⚠️ BAJO
+   └ Precio: $ 30.000 | Valor Stock: $ 0
+
+137. FRANELA CABALLERO
+   └ Código: PROD-03952
+   └ Descripción: TALLA XL
+NEGRA
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 30.000 | Valor Stock: $ 30.000
+
+138. FRANELA CABALLERO
+   └ Código: PROD-03963
+   └ Descripción: TALLA L
+BLANCO NEGRO
+   └ Categoría: Ropa
+   └ Stock: 0 (Mín: 0) ⚠️ BAJO
+   └ Precio: $ 30.000 | Valor Stock: $ 0
+
+139. FRANELA CABALLERO
+   └ Código: PROD-03970
+   └ Descripción: TALLA L 
+BLANCA GRIS 
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 40.000 | Valor Stock: $ 40.000
+
+140. FRANELA CABALLERO
+   └ Código: PROD-03984
+   └ Descripción: BLANCO/NEGRO
+TALLA M
+
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 30.000 | Valor Stock: $ 30.000
+
+141. FRANELA CABALLERO
+   └ Código: PROD-03986
+   └ Descripción: NEW YORK
+NARANJA
+TALLA XL
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 25.000 | Valor Stock: $ 25.000
+
+142. FRANELA DAMA
+   └ Código: PROD-03969
+   └ Descripción: TALLA XL
+BLANCA 
+OSO 
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 40.000 | Valor Stock: $ 40.000
+
+143. FRANELA MASCULINA
+   └ Código: PROD-03905
+   └ Descripción: COLOR TURQUESA 
+T/L
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 30.000 | Valor Stock: $ 30.000
+
+144. FRANELA NIÑO 
+   └ Código: PROD-03951
+   └ Descripción: TALLA 16 AÑOS
+NEGRA
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 30.000 | Valor Stock: $ 30.000
+
+145. FRANELA UNISEX
+   └ Código: PROD-03966
+   └ Descripción: NEGRA
+TALLA XL
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 40.000 | Valor Stock: $ 40.000
+
+146. FRANELAS UNISEX
+   └ Código: PROD-03941
+   └ Descripción: OVERSIZED
+DIFERENTES TALLAS 
+   └ Categoría: Ropa
+   └ Stock: 42 (Mín: 0) ✅
+   └ Precio: $ 40.000 | Valor Stock: $ 1.680.000
+
+147. JEAN PALAZO PEDRERIA 
+   └ Código: PROD-25427
+   └ Descripción: PALAZO DE PREDRERIA COLOR CLARO 
+MARCA GARAY
+BASTANTE PIEDRAS
+TALLA12
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 180.000 | Valor Stock: $ 180.000
+
+148. JEANS BOYFRIEND
+   └ Código: PROD-25381
+   └ Descripción: BRONFRIENS AZUL PRELAVADO
+TALLA 8
+MARCA GARAY
+   └ Categoría: Sin categoría
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 120.000 | Valor Stock: $ 120.000
+
+149. JEANS PALAZO
+   └ Código: PROD-25363
+   └ Descripción: PALAZO JEANS DE POCA PIEDRA 
+TALLA 6
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 140.000 | Valor Stock: $ 140.000
+
+150. JEANS PALAZO
+   └ Código: PROD-
+   └ Descripción: PALASO DESVAIDO EN LA INGLE
+TALLA 12
+MARCA GARAY
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 120.000 | Valor Stock: $ 120.000
+
+151. JEANS SKINNI
+   └ Código: PROD-25442
+   └ Descripción: SKINI CLASICO AZUL OSCURO 
+TALLA 10
+ MARCA GARAY
+
+   └ Categoría: Sin categoría
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 100.000 | Valor Stock: $ 100.000
+
+152. JEANS SKINNI
+   └ Código: PROD-25421
+   └ Descripción: SKINNI AZUL PRELAVADO CON DESGASTE SOLO EN EL DERECHO 
+TALLA 14
+MARCA GARAY
+   └ Categoría: Sin categoría
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 100.000 | Valor Stock: $ 100.000
+
+153. JEANS SKINNI
+   └ Código: PROD-25404
+   └ Descripción: SKINNI AZUL OSCURO 
+TALLA 12
+MARCA GARAY
+
+   └ Categoría: Sin categoría
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 100.000 | Valor Stock: $ 100.000
+
+154. JEANS SKINNI
+   └ Código: PROD-25422
+   └ Descripción: SKINNI AZUL OSCURO
+TALLA 10
+MARCA GARAY
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 100.000 | Valor Stock: $ 100.000
+
+155. LEGGIN DAMA
+   └ Código: PROD-03982
+   └ Descripción: TALLA XL
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 40.000 | Valor Stock: $ 40.000
+
+156. MONO
+   └ Código: PROD-03923
+   └ Descripción: TALLA M
+COLOR AZUL
+MARCA SPEED
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 25.000 | Valor Stock: $ 25.000
+
+157. MONO
+   └ Código: PROD-03922
+   └ Descripción: TALLA M
+VERDE
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 25.000 | Valor Stock: $ 25.000
+
+158. PALAZO JEANS
+   └ Código: PROD-25409
+   └ Descripción: PALAZO JEANS DE PEDRERIA N FORMA DE DIAAMNTE
+TALLA 10
+MARCA GARAY
+   └ Categoría: Sin categoría
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 140.000 | Valor Stock: $ 140.000
+
+159. PANTALON CABALLERO
+   └ Código: PROD-4581
+   └ Descripción: BLUE JEAN OSCURO/PRE-LAVADO
+TALLA 36
+   └ Categoría: Ropa
+   └ Stock: 2 (Mín: 0) ✅
+   └ Precio: $ 120.000 | Valor Stock: $ 240.000
+
+160. PANTALON CABALLERO
+   └ Código: PROD-8675
+   └ Descripción: BEIGE
+TALLA 36
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 120.000 | Valor Stock: $ 120.000
+
+161. PANTALON CABALLERO
+   └ Código: PROD-8439
+   └ Descripción: NEGRO
+TALLA 34
+TALLA 36
+   └ Categoría: Ropa
+   └ Stock: 2 (Mín: 0) ✅
+   └ Precio: $ 120.000 | Valor Stock: $ 240.000
+
+162. PANTALON CABALLERO
+   └ Código: PROD-2936
+   └ Descripción: CON CORREA 
+COLOR 
+PANA ACANALADA
+
+   └ Categoría: Ropa
+   └ Stock: 0 (Mín: 0) ⚠️ BAJO
+   └ Precio: $ 160.000 | Valor Stock: $ 0
+
+163. PANTALON CABALLERO
+   └ Código: PROD-03983
+   └ Descripción: DE VESTIR
+BEIGE
+TALLA 30
+TALLA 34
+   └ Categoría: Ropa
+   └ Stock: 2 (Mín: 0) ✅
+   └ Precio: $ 80.000 | Valor Stock: $ 160.000
+
+164. PANTALON DAMA
+   └ Código: PROD-1206
+   └ Descripción: PALAZZO BLANCO
+TALLA 10 
+SEDA
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 130.000 | Valor Stock: $ 130.000
+
+165. PANTALON DAMA
+   └ Código: PROD-0191
+   └ Descripción: TALLA M
+EFECTO CUERINA
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 50.000 | Valor Stock: $ 50.000
+
+166. PANTALON ESTAMPADO
+   └ Código: PROD-000013
+   └ Descripción: T/U
+   └ Categoría: Ropa
+   └ Stock: 2 (Mín: 0) ✅
+   └ Precio: $ 45.000 | Valor Stock: $ 90.000
+
+167. PANTALON LINO
+   └ Código: PROD-000012
+   └ Descripción: T/U LISO
+   └ Categoría: Ropa
+   └ Stock: 2 (Mín: 0) ✅
+   └ Precio: $ 55.000 | Valor Stock: $ 110.000
+
+168. PANTALON NIÑA
+   └ Código: PROD-03991
+   └ Descripción: BLUE JEAN 
+BOTA ABIERTA
+TALLA 12
+   └ Categoría: Ropa
+   └ Stock: 0 (Mín: 0) ⚠️ BAJO
+   └ Precio: $ 70.000 | Valor Stock: $ 0
+
+169. PANTALON NIÑA
+   └ Código: PROD-03992
+   └ Descripción: TALLA 8
+BLUE JEAN 
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 70.000 | Valor Stock: $ 70.000
+
+170. PANTALON VAQUERO
+   └ Código: PROD-000026
+   └ Descripción: T/38
+   └ Categoría: Ropa
+   └ Stock: 3 (Mín: 0) ✅
+   └ Precio: $ 55.000 | Valor Stock: $ 165.000
+
+171. PANTALON VAQUERO
+   └ Código: PROD-000027
+   └ Descripción: T/40
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 55.000 | Valor Stock: $ 55.000
+
+172. PANTALON VAQUERO
+   └ Código: PROD-000028
+   └ Descripción: T/42
+   └ Categoría: Ropa
+   └ Stock: 2 (Mín: 0) ✅
+   └ Precio: $ 55.000 | Valor Stock: $ 110.000
+
+173. PANTALONETA CABALLERO
+   └ Código: PROD-03932
+   └ Descripción: MOSTAZA
+TALLA L
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 20.000 | Valor Stock: $ 20.000
+
+174. PANTALONETA CABALLERO
+   └ Código: PROD-03920
+   └ Descripción: TALLA M
+COLOR NEGRO BLANCO
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 20.000 | Valor Stock: $ 20.000
+
+175. PANTALONETA CABALLERO
+   └ Código: PROD-03918
+   └ Descripción: TALLA XL
+COLOR AMARILLO
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 20.000 | Valor Stock: $ 20.000
+
+176. PANTALONETA CABALLERO
+   └ Código: PROD-03915
+   └ Descripción: TALLA S
+BLANCO VERDE
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 20.000 | Valor Stock: $ 20.000
+
+177. PANTALONETA NIÑO
+   └ Código: PROD-03929
+   └ Descripción: COLOR LADRILLO
+TALLA 13 AÑOS
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 20.000 | Valor Stock: $ 20.000
+
+178. PANTALONETA NIÑO
+   └ Código: PROD-03928
+   └ Descripción: LICRA/NEW YORK
+TALLA 15 AÑOS
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 20.000 | Valor Stock: $ 20.000
+
+179. PAÑUELO SEDA
+   └ Código: PROD-000042
+   └ Descripción: ESTAMPADO
+   └ Categoría: Accesorios
+   └ Stock: 4 (Mín: 0) ✅
+   └ Precio: $ 15.000 | Valor Stock: $ 60.000
+
+180. PENDIENTES ARO
+   └ Código: PROD-000043
+   └ Descripción: DORADO
+   └ Categoría: Accesorios
+   └ Stock: 5 (Mín: 0) ✅
+   └ Precio: $ 12.000 | Valor Stock: $ 60.000
+
+181. PERFUME ADIDAS masculino 
+   └ Código: PROD-031002
+   └ Descripción: Adidas caja negra  masculino 
+   └ Categoría: PERFUMES
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 540.000 | Valor Stock: $ 540.000
+   182. PERFUMEN 360 RED CABALLERO
+   └ Código: PROD-031004
+   └ Descripción: PERFUME 360 ROJO CABALLERO 
+   └ Categoría: PERFUMES
+   └ Stock: 0 (Mín: 0) ⚠️ BAJO
+   └ Precio: $ 66.000 | Valor Stock: $ 0
+
+183. PERFUMRN DE DAMA 
+   └ Código: PROD-031000
+   └ Descripción: perfumen de dama DOLLY caja azul cara de Dolly en la caja 
+   └ Categoría: PERFUMES
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 60.000 | Valor Stock: $ 60.000
+
+184. PULSERA HILO
+   └ Código: PROD-000045
+   └ Descripción: VARIOS
+   └ Categoría: Accesorios
+   └ Stock: 6 (Mín: 0) ✅
+   └ Precio: $ 8.000 | Valor Stock: $ 48.000
+
+185. SEMI PALASO
+   └ Código: PROD-25385
+   └ Descripción: SEMI PALZO
+TALLA 10
+MARCA GARY
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 120.000 | Valor Stock: $ 120.000
+
+186. SOMBRERO PAJA
+   └ Código: PROD-000046
+   └ Descripción: UNICA
+   └ Categoría: Accesorios
+   └ Stock: 3 (Mín: 0) ✅
+   └ Precio: $ 25.000 | Valor Stock: $ 75.000
+
+187. SPLASH VICTORIA SECRETS
+   └ Código: PROD-00037
+   └ Descripción: FRAGANCIAS 
+   └ Categoría: Accesorios
+   └ Stock: 11 (Mín: 0) ✅
+   └ Precio: $ 61.000 | Valor Stock: $ 671.000
+
+188. SUETER CABALLERO
+   └ Código: PROD-03967
+   └ Descripción: MANGA CORTA CON CUELLO TEJIDO
+TALLA  L 
+NEGRA 
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 50.000 | Valor Stock: $ 50.000
+
+189. SUETER CABALLERO
+   └ Código: PROD-03985
+   └ Descripción: MANGA CORTA TEJIDO 
+BLANCO TALLA XL
+MARRON TALLA L
+   └ Categoría: Ropa
+   └ Stock: 2 (Mín: 0) ✅
+   └ Precio: $ 50.000 | Valor Stock: $ 100.000
+
+190. SUETER DAMA
+   └ Código: PROD-03959
+   └ Descripción: MANGA LARGA
+TELA ACANALADA 
+TALLA L
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 30.000 | Valor Stock: $ 30.000
+
+191. SUETER NIÑA
+   └ Código: PROD-03938
+   └ Descripción: CUELLO TORTUGA 
+TALLA 4 AÑOS
+BLANCA
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 35.000 | Valor Stock: $ 35.000
+
+192. SUETER NIÑO
+   └ Código: PROD-03940
+   └ Descripción: MANGA LARGA CAPUCHA
+BLANCO 
+TALLA 12 A
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 30.000 | Valor Stock: $ 30.000
+
+193. TOP CON MANGAS
+   └ Código: PROD-03948
+   └ Descripción: CON MANGA CON CUELLO
+TALLA M
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 40.000 | Valor Stock: $ 40.000
+
+194. TOP DAMA
+   └ Código: PROD-03946
+   └ Descripción: SIN MANGA
+TEJIDO
+   └ Categoría: Ropa
+   └ Stock: 6 (Mín: 0) ✅
+   └ Precio: $ 40.000 | Valor Stock: $ 240.000
+
+195. TOP DAMA
+   └ Código: PROD-03973
+   └ Descripción: SIN MANGAS
+FLOREADO
+TALLA L
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 45.000 | Valor Stock: $ 45.000
+
+196. TOP DAMA
+   └ Código: PROD-03988
+   └ Descripción: TALLA L
+FUCSIA TRANSPARENTE
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 30.000 | Valor Stock: $ 30.000
+
+197. TOP DAMA
+   └ Código: PROD-03987
+   └ Descripción: COLOR VIOLETA
+TALLA S
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 30.000 | Valor Stock: $ 30.000
+
+198. TOP LENCERO
+   └ Código: PROD-000020
+   └ Descripción: T/U
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 25.000 | Valor Stock: $ 25.000
+
+199. TOP NIÑA
+   └ Código: PROD-03933
+   └ Descripción: TALLA 12 AÑOS
+ROSA
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 30.000 | Valor Stock: $ 30.000
+
+200. TOPS FENNYX
+└ Código: PRO 031006
+   └ Categoría: Ropa
+   └ Stock: 5 (Mín: 0) ✅
+   └ Precio: $ 15.000 | Valor Stock: $ 75.000
+
+201. VESTIDO BLANCO
+   └ Código: PROD-000018
+   └ Descripción: T/M
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 45.000 | Valor Stock: $ 45.000
+
+202. VESTIDO CAMISERO
+   └ Código: PROD-000011
+   └ Descripción: T/U LISO
+   └ Categoría: Ropa
+   └ Stock: 2 (Mín: 0) ✅
+   └ Precio: $ 55.000 | Valor Stock: $ 110.000
+
+203. VESTIDO CORTO
+   └ Código: PROD-000014
+   └ Descripción: T/S
+   └ Categoría: Ropa
+   └ Stock: 2 (Mín: 0) ✅
+   └ Precio: $ 55.000 | Valor Stock: $ 110.000
+
+204. VESTIDO CORTO LINO
+   └ Código: PROD-000004
+   └ Descripción: T/U (Varios)
+   └ Categoría: Ropa
+   └ Stock: 2 (Mín: 0) ✅
+   └ Precio: $ 60.000 | Valor Stock: $ 120.000
+
+205. VESTIDO DAMA
+   └ Código: PROD-1595
+   └ Descripción: STRAPLE
+TALLA M
+COLOR BEIGE 
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 165.000 | Valor Stock: $ 165.000
+
+206. VESTIDO DAMA
+   └ Código: PROD-03947
+   └ Descripción: BEIGE CON NEGRO
+TALLA L
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 60.000 | Valor Stock: $ 60.000
+
+207. VESTIDO ENCAJE
+   └ Código: PROD-000015
+   └ Descripción: T/L
+   └ Categoría: Ropa
+   └ Stock: 2 (Mín: 0) ✅
+   └ Precio: $ 65.000 | Valor Stock: $ 130.000
+
+208. VESTIDO ESTAMPADO
+   └ Código: PROD-000002
+   └ Descripción: T/U
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 20.000 | Valor Stock: $ 20.000
+
+209. VESTIDO FIESTA
+   └ Código: PROD-000016
+   └ Descripción: T/L
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 75.000 | Valor Stock: $ 75.000
+
+210. VESTIDO HILO
+   └ Código: PROD-000007
+   └ Descripción: T/U
+   └ Categoría: Ropa
+   └ Stock: 2 (Mín: 0) ✅
+   └ Precio: $ 55.000 | Valor Stock: $ 110.000
+
+211. VESTIDO LARGO ESTAMPADO
+   └ Código: PROD-000003
+   └ Descripción: T/U (Varios)
+   └ Categoría: Ropa
+   └ Stock: 2 (Mín: 0) ✅
+   └ Precio: $ 55.000 | Valor Stock: $ 110.000
+
+212. VESTIDO LARGO LINO
+   └ Código: PROD-000005
+   └ Descripción: T/U
+   └ Categoría: Ropa
+   └ Stock: 2 (Mín: 0) ✅
+   └ Precio: $ 65.000 | Valor Stock: $ 130.000
+
+213. VESTIDO NEGRO
+   └ Código: PROD-000017
+   └ Descripción: T/L
+   └ Categoría: Ropa
+   └ Stock: 2 (Mín: 0) ✅
+   └ Precio: $ 55.000 | Valor Stock: $ 110.000
+
+214. VESTIDO PUNTO
+   └ Código: PROD-000010
+   └ Descripción: T/U LISO
+   └ Categoría: Ropa
+   └ Stock: 2 (Mín: 0) ✅
+   └ Precio: $ 45.000 | Valor Stock: $ 90.000
+
+215. VESTIDO STRAPPLE
+   └ Código: 02806
+   └ Descripción: COLOR VIOLETA OSCURO CON ELASTICOS
+T/S
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 45.000 | Valor Stock: $ 45.000
+
+216. VESTIDO TUL BORDADO
+   └ Código: PROD-000006
+   └ Descripción: T/U
+   └ Categoría: Ropa
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 85.000 | Valor Stock: $ 85.000
+
+217. VESTIDO VUELO
+   └ Código: PROD-000021
+   └ Descripción: T/S
+   └ Categoría: Ropa
+   └ Stock: 2 (Mín: 0) ✅
+   └ Precio: $ 65.000 | Valor Stock: $ 130.000
+
+218. ZAPATOS
+   └ Código: PROD-000001
+   └ Descripción: TALLA S
+   └ Categoría: Calzado
+   └ Stock: 7 (Mín: 1) ✅
+   └ Precio: $ 1.000 | Valor Stock: $ 7.000
+
+219. ZAPATOS TACON
+   └ Código: PROD-000036
+   └ Descripción: T/37
+   └ Categoría: Calzado
+   └ Stock: 2 (Mín: 0) ✅
+
+└ Precio: $ 65.000 | Valor Stock: $ 130.000
+
+220. perfume BLUE
+   └ Código: PROD-031003
+   └ Descripción: CAJA AZUL CELESTE BLUE
+   └ Categoría: PERFUMES
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 660.000 | Valor Stock: $ 660.000
+
+221. perfume GOOD dama
+   └ Código: PROD-03998
+   └ Descripción: perfume HOLLISTER  FELIN GOOD dama caja rosada morada en degrade
+   └ Categoría: PERFUMES
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 66.000 | Valor Stock: $ 66.000
+
+222. perfume NOIR caballero
+   └ Código: PROD-03996
+   └ Descripción: PERFUME SEXY SECRET NOIR CABALLERO
+CAJA NEGRA
+
+   └ Categoría: Sin categoría
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 66.000 | Valor Stock: $ 66.000
+
+223. perfume PARIS DAMA
+   └ Código: PROD-03997
+   └ Descripción: WITH LOVE FROM PARIS caja rosada prefume dama
+   └ Categoría: PERFUMES
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 66.000 | Valor Stock: $ 66.000
+
+224. perfume TOMMY
+   └ Código: PROD-03999
+   └ Descripción: PERFUME TOMMY DE DAMA
+   └ Categoría: PERFUMES
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 60.000 | Valor Stock: $ 60.000
+
+225. perfume de dama CANCAN
+   └ Código: PROD-031001
+   └ Descripción: PERFUMEN CAJA BLANCA CANCAN PARIA HILTON
+   └ Categoría: PERFUMES
+   └ Stock: 1 (Mín: 0) ✅
+   └ Precio: $ 77.000 | Valor Stock: $ 77.000
+
+226. zapatos
+   └ Código: PROD 031007
+   └ Descripción: botas deportivas 
+   └ Categoría: Calzado
+   └ Stock: 8 (Mín: 0) ✅
+   └ Precio: $ 80.000 | Valor Stock: $ 640.000
+
+

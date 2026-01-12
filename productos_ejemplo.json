@@ -1,0 +1,48 @@
+[
+    {
+        "code": "EJEMPLO-001",
+        "name": "Laptop HP Pavilion 15",
+        "price": 850.50,
+        "description": "Laptop HP Pavilion con Intel Core i5, 16GB RAM, 512GB SSD",
+        "category": "Electrónica",
+        "stock": 10,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "EJEMPLO-002",
+        "name": "Mouse Inalámbrico Logitech M185",
+        "price": 25.99,
+        "description": "Mouse inalámbrico con receptor USB nano",
+        "category": "Electrónica",
+        "stock": 50,
+        "active": true,
+        "image_path": ""
+    },
+    {
+        "code": "EJEMPLO-003",
+        "name": "Teclado Mecánico RGB",
+        "price": 120.00,
+        "description": "Teclado mecánico para gaming con iluminación RGB",
+        "category": "Electrónica",
+        "stock": 15,
+        "active": true
+    },
+    {
+        "code": "ROPA-001",
+        "name": "Camiseta Nike Deportiva",
+        "price": 35.00,
+        "description": "Camiseta deportiva talla M, color negro",
+        "category": "Ropa",
+        "stock": 25,
+        "active": true
+    },
+    {
+        "code": "HOGAR-001",
+        "name": "Licuadora Oster 10 velocidades",
+        "price": 89.99,
+        "description": "Licuadora con vaso de vidrio de 1.5 litros",
+        "category": "Hogar",
+        "stock": 12
+    }
+]

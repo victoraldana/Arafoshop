@@ -1,0 +1,11 @@
+# ARAFOSHOP v4 - Kivy Version
+# Core Dependencies
+kivy[base]>=2.2.1
+pillow>=10.0.0
+pywin32>=306
+
+# Database
+# SQLite3 is included in Python standard library
+
+# Additional utilities (if needed)
+python-dateutil>=2.8.2
